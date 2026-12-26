@@ -1,17 +1,27 @@
 # Rainwater Harvesting
 
-An informational website about rainwater harvesting systems: how they work, filter types, storage tanks, and their benefits.
+An informational website about collecting and storing rainwater: how it works, which filters there are, how the water is stored and what it is good for.
 
-![The page on collecting rainwater](docs/images/page.jpg)
+![The part on harvesting techniques](docs/images/page.jpg)
+
+## What is on the page
+
+- Techniques, with a slideshow and a guide in steps for measuring runoff on a field
+- Categories, utilisation and developments
+- Contact
 
 ## Tech stack
 
-HTML · CSS
+HTML, CSS and Bootstrap 5
 
-## Local setup
+## Files
 
-Open `index.html` directly in a browser, or serve the folder with any static file server.
+| Path | What it is |
+|---|---|
+| `index.html` | The whole page |
+| `style.css` | Styles |
+| `images/` | Pictures |
 
-## More
+## Getting started
 
-Other work and contact: [sabasolves.com](https://sabasolves.com)
+Open `index.html` in a browser. There is nothing to install. Bootstrap and some pictures load from the internet.
